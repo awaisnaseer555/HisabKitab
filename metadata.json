@@ -1,0 +1,6 @@
+{
+  "name": "HisabKitab",
+  "description": "Personal finance management with accounts, double-entry ledger, loans, Zakat, local-first Room database, continuous Firebase sync, cloud backup, and PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

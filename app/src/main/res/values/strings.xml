@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">HisabKitab</string>
+    <string name="shortcut_add_expense_short">+ Expense</string>
+    <string name="shortcut_add_expense_long">Add New Expense</string>
+    <string name="shortcut_add_income_short">+ Income</string>
+    <string name="shortcut_add_income_long">Add New Income</string>
+    <string name="shortcut_split_short">Split Bill</string>
+    <string name="shortcut_split_long">Split Group Expense</string>
+    <string name="widget_description">Quick Glance &amp; Add Transaction Widget</string>
+</resources>

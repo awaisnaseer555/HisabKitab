@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Canonical Color Scheme: #061A24 #0B3A53 #0FA3B1 #B5E2FA #F3FAFF -->
+    <color name="midnight_navy">#061A24</color>
+    <color name="deep_ocean">#0B3A53</color>
+    <color name="vibrant_teal">#0FA3B1</color>
+    <color name="ice_sky">#B5E2FA</color>
+    <color name="ice_white">#F3FAFF</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
